@@ -1,7 +1,4 @@
 # Chào bạn đến với GitHub của mình! 🎉
-
-![Banner](https://via.placeholder.com/1200x300.png?text=Chưa+có+project+nào+nhưng+có+README+vui+nhé!)
-
 ---
 
 ## 🧑‍💻 Về mình
